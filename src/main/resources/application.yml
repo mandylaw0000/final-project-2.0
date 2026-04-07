@@ -1,0 +1,18 @@
+finnhub:
+  api-key: ${FINNHUB_API_KEY}
+  base-url: https://finnhub.io/api/v1
+
+cache:
+  profile:
+    ttl-minutes: 60
+
+historical:
+  data-dir: ./data/historical
+  yahoo:
+    base-url: https://query1.finance.yahoo.com/v7/finance/download
+
+spring:
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration
+      - org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration
